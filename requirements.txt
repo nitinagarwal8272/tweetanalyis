@@ -1,0 +1,6 @@
+streamlit
+tweepy
+textblob
+pandas
+matplotlib
+python-dotenv
